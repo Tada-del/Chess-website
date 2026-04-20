@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140">
+  <g transform="translate(10,10)">
+    <path d="M20 100 C40 20, 100 20, 100 100 Z" fill="#111827" stroke="#000" stroke-width="2"/>
+    <text x="60" y="82" font-family="Georgia, serif" font-size="56" fill="#ffffff" text-anchor="middle">N</text>
+  </g>
+</svg>
